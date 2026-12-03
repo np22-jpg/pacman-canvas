@@ -11,7 +11,7 @@ COPY ./ ./
 
 
 
-FROM  quay.io/sclorg/nodejs-20-minimal-c9s@sha256:7ef3b5d1fa5bccd12482174a46c0870d8fb0b8eb855beac985a9d41d37014bc6 AS release
+FROM  quay.io/sclorg/nodejs-20-minimal-c9s@sha256:045b436e5f7501c69525b4544f2720e5fd425acf39425adcc473299a03bc9fcd AS release
 
 LABEL maintainer="TitaniumNetwork Ultraviolet Team"
 LABEL summary="Ultraviolet Proxy Image"
